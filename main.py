@@ -2,7 +2,7 @@ import os
 
 # Funniest excuse for being late, in one line.
 
-ENTRY = """My neighbour knocked at 8:15 holding a flat-pack wardrobe and a screwdriver, saying 'two minutes'; at 8:47 I was holding the wardrobe, the screwdriver, and his marriage together."""
+ENTRY = """The café gave my order to a man named Dan, gave Dan's order to me, and the three of us negotiated like a small trade summit until someone's toast went cold."""
 
 assert 1 <= len(ENTRY) <= 200, len(ENTRY)
 
